@@ -1,0 +1,6 @@
+com\micro\reactionservice\WorkFlowHandler.class
+com\micro\reactionservice\BuisnessLogic\PromptPublisher.class
+com\micro\reactionservice\BuisnessLogic\ReactionController.class
+com\micro\reactionservice\DatabaseAdapter\ReactionRepository.class
+com\micro\reactionservice\BuisnessLogic\ReactionService.class
+com\micro\reactionservice\model\Type.class

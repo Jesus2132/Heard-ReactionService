@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: reaction-service
+
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/heard
+
+  cloud:
+    stream:
+      default-binder: rabbit
+      bindings:
+        reactionCreated-out-0:
+          destination: reaction.created
+          content-type: application/json
+        reactionUpdated-out-0:
+          destination: reaction.updated
+          content-type: application/json
+
+  rabbitmq:
+    host: localhost
+    port: 5672
